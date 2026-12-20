@@ -1,0 +1,21 @@
+{
+  "nav_profile": "Profile",
+  "nav_billing": "Billing",
+  "nav_notifications": "Notifications",
+  "nav_security": "Security",
+  "title": "Billing",
+  "plan_label": "Current plan",
+  "badge": "Most popular",
+  "plan_price": "₹1,499 / month",
+  "renews": "Renews automatically on 1 January",
+  "seats_title": "Team seats",
+  "you_have": "You have",
+  "seats_left": "seats left",
+  "billing_email": "Billing email",
+  "tax_id": "GST number",
+  "save": "Save changes",
+  "upgrade": "Upgrade",
+  "cancel": "Cancel plan",
+  "invoices": "Invoices",
+  "download_all": "Download all"
+}

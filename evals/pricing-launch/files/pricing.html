@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.4 system-ui, sans-serif; color: #1d1d1f; }
+  main { max-width: 1000px; margin: 0 auto; padding: 24px 16px; text-align: center; }
+  .toggle { display: inline-flex; border: 1px solid #ccc; border-radius: 20px; overflow: hidden; margin: 12px 0 24px; }
+  .toggle button { width: 90px; padding: 8px 0; border: 0; background: #fff; font: inherit; white-space: nowrap; overflow: hidden; }
+  .toggle button.on { background: #1d1d1f; color: #fff; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; text-align: left; }
+  .plan { border: 1px solid #ddd; border-radius: 12px; padding: 20px; position: relative; }
+  .plan h2 { margin: 0; font-size: 20px; height: 28px; }
+  .plan .tag { position: absolute; top: 18px; right: 18px; font-size: 12px; background: #e7f0ff; color: #1d4ed8; padding: 2px 8px; border-radius: 10px; }
+  .plan .for { color: #666; height: 40px; overflow: hidden; margin: 6px 0 12px; }
+  .plan .price { font-size: 28px; font-weight: 700; }
+  .plan ul { padding-left: 18px; min-height: 90px; }
+  .cta { display: inline-block; width: 150px; text-align: center; padding: 10px 0; border-radius: 8px; background: #1d4ed8; color: #fff; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  table { width: 100%; border-collapse: collapse; margin-top: 32px; table-layout: fixed; }
+  th, td { border-bottom: 1px solid #eee; padding: 8px; white-space: nowrap; overflow: hidden; }
+  th:first-child, td:first-child { text-align: left; width: 40%; }
+</style>
+</head>
+<body>
+<main>
+  <h1 data-i18n="title">Simple pricing</h1>
+  <div class="toggle"><button class="on" data-i18n="monthly">Monthly</button><button data-i18n="yearly">Yearly</button></div>
+  <div class="plans">
+    <div class="plan"><h2 data-i18n="starter">Starter</h2><p class="for" data-i18n="starter_for">For individuals getting started</p>
+      <div class="price">€9</div><ul><li data-i18n="f_projects3">3 projects</li><li data-i18n="f_support_email">Email support</li></ul>
+      <a class="cta" href="#" data-i18n="start_trial">Start free trial</a></div>
+    <div class="plan"><h2 data-i18n="team">Team</h2><span class="tag" data-i18n="popular">Most popular</span><p class="for" data-i18n="team_for">For growing teams that collaborate daily</p>
+      <div class="price">€29</div><ul><li data-i18n="f_projects_unl">Unlimited projects</li><li data-i18n="f_permissions">Advanced permissions</li><li data-i18n="f_support_priority">Priority support</li></ul>
+      <a class="cta" href="#" data-i18n="start_trial">Start free trial</a></div>
+    <div class="plan"><h2 data-i18n="enterprise">Enterprise</h2><p class="for" data-i18n="ent_for">For organisations with security and compliance needs</p>
+      <div class="price" data-i18n="custom">Custom</div><ul><li data-i18n="f_sso">Single sign-on</li><li data-i18n="f_audit">Audit log</li></ul>
+      <a class="cta" href="#" data-i18n="contact_sales">Contact sales</a></div>
+  </div>
+  <table>
+    <tr><th></th><th data-i18n="starter">Starter</th><th data-i18n="team">Team</th><th data-i18n="enterprise">Enterprise</th></tr>
+    <tr><td data-i18n="row_storage">Storage per user</td><td>10 GB</td><td>100 GB</td><td data-i18n="unlimited">Unlimited</td></tr>
+    <tr><td data-i18n="row_history">Version history</td><td>30 days</td><td>1 year</td><td data-i18n="unlimited">Unlimited</td></tr>
+  </table>
+  <p>Prices exclude VAT. Cancel anytime.</p>
+</main>
+<script type="module" src="i18n.js"></script>
+</body>
+</html>

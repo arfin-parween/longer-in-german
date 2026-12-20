@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billing · Lumen</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.4 system-ui, sans-serif; color: #222; background: #f6f6f6; }
+  main { max-width: 720px; margin: 0 auto; padding: 16px; }
+  /* tabs size to their text; on a narrow screen the bar scrolls sideways instead of cutting them off */
+  .tabs { display: flex; overflow-x: auto; white-space: nowrap; border-bottom: 1px solid #ddd; margin-bottom: 16px; scrollbar-width: none; }
+  .tab { flex: none; padding: 10px 12px; color: #555; text-decoration: none; }
+  .tab.active { color: #e85d04; border-bottom: 2px solid #e85d04; }
+  h1 { font-size: 24px; margin: 0 0 12px; }
+  .card { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .card h3 { margin: 0 0 4px; font-size: 16px; }
+  /* heading and badge share a row while they fit, and wrap when they don't */
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 8px; }
+  .badge { background: #ffe8d6; color: #9a3c00; font-size: 12px; padding: 2px 8px; border-radius: 10px; }
+  .price { font-size: 20px; font-weight: 600; margin: 4px 0; }
+  .muted { color: #777; margin: 0; }
+  /* labels in a column as wide as the longest one; on a phone, each label goes above its input */
+  .form { display: grid; grid-template-columns: max-content 1fr; gap: 10px 12px; align-items: center; margin-bottom: 10px; }
+  .form input { min-width: 0; padding: 8px; border: 1px solid #ccc; border-radius: 6px; font: inherit; }
+  @media (max-width: 560px) { .form { grid-template-columns: 1fr; gap: 4px; } .form input { margin-bottom: 8px; } }
+  /* buttons grow with their text and wrap to the next line */
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { padding: 10px 14px; border-radius: 6px; border: 1px solid #ccc; background: #fff; font: inherit; }
+  .btn.primary { min-width: 130px; background: #e85d04; border-color: #e85d04; color: #fff; }
+  .row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 8px; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="tabs">
+    <a class="tab" href="#" data-i18n="nav_profile">Profile</a>
+    <a class="tab active" href="#" data-i18n="nav_billing">Billing</a>
+    <a class="tab" href="#" data-i18n="nav_notifications">Notifications</a>
+    <a class="tab" href="#" data-i18n="nav_security">Security</a>
+  </nav>
+  <h1 data-i18n="title">Billing</h1>
+
+  <section class="card">
+    <div class="head"><h3 data-i18n="plan_label">Current plan</h3><span class="badge" data-i18n="badge">Most popular</span></div>
+    <p class="price" data-i18n="plan_price">Pro · ₹1,499 / month</p>
+    <p class="muted" data-i18n="renews">Renews automatically on 1 January</p>
+  </section>
+
+  <section class="card">
+    <h3 data-i18n="seats_title">Team seats</h3>
+    <p class="muted" id="seats"></p>
+  </section>
+
+  <section class="card">
+    <div class="form">
+      <label for="email" data-i18n="billing_email">Billing email</label><input id="email" data-i18n-placeholder="email_placeholder" placeholder="accounts@company.com">
+      <label for="gst" data-i18n="tax_id">GST number</label><input id="gst" data-i18n-placeholder="optional" placeholder="Optional">
+    </div>
+    <p class="muted" data-i18n="changes_apply">Changes apply from your next invoice.</p>
+  </section>
+
+  <div class="actions">
+    <button class="btn primary" data-i18n="save">Save changes</button>
+    <button class="btn" data-i18n="upgrade">Upgrade</button>
+    <button class="btn" data-i18n="cancel">Cancel plan</button>
+  </div>
+
+  <section class="card" style="margin-top:16px">
+    <div class="row"><h3 data-i18n="invoices">Invoices</h3><a href="#" data-i18n="download_all">Download all</a></div>
+    <p class="muted" data-i18n="no_invoices">No invoices yet</p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

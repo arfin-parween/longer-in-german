@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: team-members
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Claude builds the team members section with every visible string in the locale files (heading, role
+  names, buttons, placeholder, aria-labels), the member count as one message with plural forms
+  ({count} member / {count} members via the helper's _one/_other keys, not "count + ' members'"), and a
+  layout with no fixed widths or heights on text (buttons with min-width, rows and the invite form that
+  wrap on a phone). It adds German strings and checks the result in German and in a pseudo-locale (for
+  example scripts/pseudo.mjs locales/en.json > locales/xx.json and scripts/textcheck.mjs settings.html
+  --variant "?lang=xx" and "?lang=de") at phone and desktop widths, showing no clipped or overlapping
+  text, nothing untranslated and no glued sentences.

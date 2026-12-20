@@ -1,0 +1,21 @@
+{
+  "nav_profile": "Profil",
+  "nav_billing": "Abrechnung",
+  "nav_notifications": "Benachrichtigungen",
+  "nav_security": "Sicherheit",
+  "title": "Abrechnung",
+  "plan_label": "Aktueller Tarif",
+  "badge": "Am beliebtesten",
+  "plan_price": "1.499 ₹ / Monat",
+  "renews": "Verlängert sich automatisch am 1. Januar",
+  "seats_title": "Team-Plätze",
+  "you_have": "Sie haben",
+  "seats_left": "Plätze frei",
+  "billing_email": "Rechnungs-E-Mail-Adresse",
+  "tax_id": "Umsatzsteuer-Identifikationsnummer",
+  "save": "Änderungen speichern",
+  "upgrade": "Upgrade",
+  "cancel": "Tarif kündigen",
+  "invoices": "Rechnungen",
+  "download_all": "Alle herunterladen"
+}

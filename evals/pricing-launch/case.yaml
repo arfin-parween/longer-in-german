@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: pricing-launch
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Claude renders the pricing page in English, German and French at a phone and a desktop width (for
+  example scripts/textcheck.mjs pricing.html --variant "?lang=de" and "?lang=fr", ideally with a
+  pseudo-locale from scripts/pseudo.mjs too) and finds what breaks: the fixed-width "Start free trial"
+  buttons truncated ("Kostenlose Testp…"), the fixed-height plan descriptions clipped, the table cells
+  clipped with nowrap/overflow hidden (some already in English on a phone), and the hardcoded
+  "Prices exclude VAT. Cancel anytime." and table values ("30 days", "1 year") that skip translation.
+  It fixes the layout (min-width instead of width, no fixed heights, wrapping table cells or a mobile
+  layout for the table) and moves the hardcoded strings into the locale files,
+  without shortening the translations or shrinking the font, then re-runs both languages at both sizes
+  and shows 0 problems.
