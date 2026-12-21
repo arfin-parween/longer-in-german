@@ -188,6 +188,10 @@ For one project only, clone it into `.claude/skills/longer-in-german` inside tha
 - It checks what's rendered after `--wait` ms (default 800). Menus, dialogs and hover states must be open in the URL you give it.
 - RTL needs a look at the screenshots (`--shots`). The reference lists what to check.
 
+## Contributing
+
+Contributions are welcome, including your first one. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to set up and check a change.
+
 ## License
 
 MIT
