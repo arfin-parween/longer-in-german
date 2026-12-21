@@ -120,7 +120,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const args = process.argv.slice(2);
   const ei = args.indexOf("--expand");
   const expand = ei >= 0 ? Number(args.splice(ei, 2)[1]) : null;
-  if (!args[0]) { console.error("usage: node pseudo.mjs en.json [--expand 0.4] > xx.json"); process.exit(2); }
+  if (!args[0] || args.includes("--help")) { console.error("usage: node pseudo.mjs en.json [--expand 0.4] > xx.json"); process.exit(args[0] ? 0 : 2); }
   const src = JSON.parse(readFileSync(args[0], "utf8"));
   process.stdout.write(JSON.stringify(walk(src, expand), null, 2) + "\n");
 }
